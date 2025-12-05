@@ -1,4 +1,4 @@
-# bridge_mapping
+# gps_lidar_mapping
 
 A ROS 2 Humble package that publishes the `map → base_link` transform from GPS (RTK) + IMU and accumulates LiDAR points in the `map` frame to generate a bridge section PCD map.
 
